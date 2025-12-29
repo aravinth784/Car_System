@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "122478524268",
+    "project_id": "car-system-79867",
+    "storage_bucket": "car-system-79867.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122478524268:android:f5a73c0ddbe0ec87a7e549",
+        "android_client_info": {
+          "package_name": "com.example.carsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2PguF-LHg6c5IxOJgahYNIfXOBP_NVF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
